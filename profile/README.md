@@ -35,7 +35,7 @@
 | | |
 |---|---|
 | **Built-in plugins** | [cktImg](https://github.com/Scouren/cktImg): netlist to schematic drawing · [GmIdW](https://github.com/Scouren/GmIdW): gm/Id sizing · [Secular](https://github.com/Scouren/Secular): layout generation to GDS · [LayoutRack](https://github.com/Scouren/LayoutRack): rule decks, DRC, LVS and PEX runs and their results · [SpiceRack](https://github.com/Scouren/SPRack): netlists and simulator runs in every SPICE dialect |
-| **From the store** | [Interoperate](https://github.com/Scouren/Interoperate): import and export with xschem and Virtuoso, PDK installs · [Schemify-Themes](https://github.com/Scouren/Schemify-Themes): themes and colour schemes · [Version-Control](https://github.com/Scouren/Schemify-Git): git and other version control, with the source control pane, badges and diff |
+| **From the store** | [Interoperate](https://github.com/Scouren/Interoperate): import and export with xschem and Virtuoso, PDK installs · [Schemify-Themes](https://github.com/Scouren/Schemify-Themes): themes and colour schemes · [Version-Control](https://github.com/Scouren/Version-Control): git and other version control, with the source control pane, badges and diff |
 
 ### From schematic to simulation, step by step
 
