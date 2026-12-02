@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="700" viewBox="0 0 920 700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Scouren project status</title>
-<desc id="d">Per project: issues closed and still open, and commits per week over the last 26 weeks. The table below the chart has the same projects. Updated 2026-11-30.</desc>
+<desc id="d">Per project: issues closed and still open, and commits per week over the last 26 weeks. The table below the chart has the same projects. Updated 2026-12-02.</desc>
 <text x="0" y="22" font-size="18" font-weight="600" fill="#f0f6fc">Project status</text>
-<text x="0" y="44" font-size="12" fill="#9198a1">Issues closed so far, and commits per week over the last 26 weeks (each row on its own scale). Updated 2026-11-30.</text>
+<text x="0" y="44" font-size="12" fill="#9198a1">Issues closed so far, and commits per week over the last 26 weeks (each row on its own scale). Updated 2026-12-02.</text>
 <rect x="210" y="66" width="10" height="10" rx="2" fill="#3987e5"/>
 <text x="225" y="75" font-size="12" fill="#9198a1">closed</text>
 <rect x="280" y="66" width="10" height="10" rx="2" fill="#184f95"/>
@@ -13,25 +13,25 @@
 <text x="0" y="141.0" font-size="13" font-weight="500" fill="#f0f6fc">Schemify-Plugins</text>
 <text x="210" y="141.0" font-size="12" fill="#656c76">no issues yet</text>
 <line x1="600" y1="147.0" x2="820" y2="147.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,147.0 608.8,147.0 617.6,147.0 626.4,147.0 635.2,147.0 644.0,147.0 652.8,147.0 661.6,147.0 670.4,147.0 679.2,147.0 688.0,147.0 696.8,147.0 705.6,147.0 714.4,147.0 723.2,147.0 732.0,147.0 740.8,147.0 749.6,147.0 758.4,147.0 767.2,147.0 776.0,147.0 784.8,127.0 793.6,138.7 802.4,142.0 811.2,147.0 820.0,147.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="141.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">20 commits</text>
+<polyline points="600.0,147.0 608.8,147.0 617.6,147.0 626.4,147.0 635.2,147.0 644.0,147.0 652.8,147.0 661.6,147.0 670.4,147.0 679.2,147.0 688.0,147.0 696.8,147.0 705.6,147.0 714.4,147.0 723.2,147.0 732.0,147.0 740.8,147.0 749.6,147.0 758.4,147.0 767.2,147.0 776.0,147.0 784.8,127.0 793.6,138.7 802.4,142.0 811.2,147.0 820.0,137.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="141.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">26 commits</text>
 <text x="0" y="171.0" font-size="13" font-weight="500" fill="#f0f6fc">GmIdW</text>
 <rect x="210" y="162.0" width="250" height="10" rx="3" fill="#184f95"/>
 <text x="470" y="171.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">0% closed · 1 open</text>
 <line x1="600" y1="177.0" x2="820" y2="177.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,177.0 608.8,177.0 617.6,177.0 626.4,177.0 635.2,177.0 644.0,177.0 652.8,177.0 661.6,177.0 670.4,177.0 679.2,177.0 688.0,177.0 696.8,177.0 705.6,177.0 714.4,177.0 723.2,177.0 732.0,177.0 740.8,177.0 749.6,163.7 758.4,157.0 767.2,170.3 776.0,173.7 784.8,160.3 793.6,170.3 802.4,177.0 811.2,157.0 820.0,163.7" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="171.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">30 commits</text>
+<polyline points="600.0,177.0 608.8,177.0 617.6,177.0 626.4,177.0 635.2,177.0 644.0,177.0 652.8,177.0 661.6,177.0 670.4,177.0 679.2,177.0 688.0,177.0 696.8,177.0 705.6,177.0 714.4,177.0 723.2,177.0 732.0,177.0 740.8,177.0 749.6,163.7 758.4,157.0 767.2,170.3 776.0,173.7 784.8,160.3 793.6,170.3 802.4,177.0 811.2,157.0 820.0,160.3" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="171.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">31 commits</text>
 <text x="0" y="201.0" font-size="13" font-weight="500" fill="#f0f6fc">Interoperate</text>
 <rect x="210" y="192.0" width="250" height="10" rx="3" fill="#184f95"/>
 <text x="470" y="201.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">0% closed · 11 open</text>
 <line x1="600" y1="207.0" x2="820" y2="207.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,207.0 608.8,207.0 617.6,207.0 626.4,207.0 635.2,207.0 644.0,207.0 652.8,207.0 661.6,207.0 670.4,207.0 679.2,207.0 688.0,207.0 696.8,207.0 705.6,207.0 714.4,207.0 723.2,207.0 732.0,207.0 740.8,207.0 749.6,207.0 758.4,196.4 767.2,206.1 776.0,206.7 784.8,187.0 793.6,203.5 802.4,206.3 811.2,207.0 820.0,206.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="201.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">283 commits</text>
+<polyline points="600.0,207.0 608.8,207.0 617.6,207.0 626.4,207.0 635.2,207.0 644.0,207.0 652.8,207.0 661.6,207.0 670.4,207.0 679.2,207.0 688.0,207.0 696.8,207.0 705.6,207.0 714.4,207.0 723.2,207.0 732.0,207.0 740.8,207.0 749.6,207.0 758.4,196.4 767.2,206.1 776.0,206.7 784.8,187.0 793.6,203.5 802.4,206.3 811.2,207.0 820.0,205.4" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="201.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">287 commits</text>
 <text x="0" y="231.0" font-size="13" font-weight="500" fill="#f0f6fc">Schemify-Themes</text>
 <text x="210" y="231.0" font-size="12" fill="#656c76">no issues yet</text>
 <line x1="600" y1="237.0" x2="820" y2="237.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,237.0 608.8,237.0 617.6,237.0 626.4,237.0 635.2,237.0 644.0,237.0 652.8,237.0 661.6,237.0 670.4,237.0 679.2,237.0 688.0,237.0 696.8,237.0 705.6,237.0 714.4,237.0 723.2,237.0 732.0,237.0 740.8,237.0 749.6,237.0 758.4,237.0 767.2,237.0 776.0,217.0 784.8,217.0 793.6,227.0 802.4,227.0 811.2,237.0 820.0,237.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="231.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">6 commits</text>
+<polyline points="600.0,237.0 608.8,237.0 617.6,237.0 626.4,237.0 635.2,237.0 644.0,237.0 652.8,237.0 661.6,237.0 670.4,237.0 679.2,237.0 688.0,237.0 696.8,237.0 705.6,237.0 714.4,237.0 723.2,237.0 732.0,237.0 740.8,237.0 749.6,237.0 758.4,237.0 767.2,237.0 776.0,217.0 784.8,217.0 793.6,227.0 802.4,227.0 811.2,237.0 820.0,217.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="231.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">8 commits</text>
 <text x="0" y="260" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#656c76">SIMULATION</text>
 <line x1="0" y1="265" x2="920" y2="265" stroke="#30363d" stroke-width="1"/>
 <text x="0" y="287.0" font-size="13" font-weight="500" fill="#f0f6fc">ESpice</text>
@@ -42,9 +42,9 @@
 <polyline points="600.0,289.7 608.8,289.4 617.6,289.4 626.4,289.4 635.2,289.8 644.0,290.0 652.8,288.8 661.6,290.0 670.4,289.1 679.2,288.5 688.0,288.9 696.8,288.8 705.6,289.1 714.4,288.9 723.2,289.4 732.0,289.1 740.8,288.7 749.6,288.9 758.4,289.2 767.2,273.0 776.0,283.4 784.8,289.2 793.6,293.0 802.4,293.0 811.2,293.0 820.0,293.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="830" y="287.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">727 commits</text>
 <text x="0" y="317.0" font-size="13" font-weight="500" fill="#f0f6fc">VerA</text>
-<rect x="210" y="308.0" width="239" height="10" rx="3" fill="#3987e5"/>
-<rect x="451" y="308.0" width="9" height="10" rx="3" fill="#184f95"/>
-<text x="470" y="317.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">97% closed · 3 open</text>
+<rect x="210" y="308.0" width="237" height="10" rx="3" fill="#3987e5"/>
+<rect x="449" y="308.0" width="11" height="10" rx="3" fill="#184f95"/>
+<text x="470" y="317.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">95% closed · 4 open</text>
 <line x1="600" y1="323.0" x2="820" y2="323.0" stroke="#30363d" stroke-width="1"/>
 <polyline points="600.0,319.3 608.8,319.2 617.6,319.9 626.4,320.1 635.2,319.9 644.0,320.5 652.8,320.1 661.6,319.9 670.4,319.6 679.2,319.8 688.0,319.4 696.8,320.6 705.6,320.2 714.4,320.2 723.2,319.7 732.0,319.5 740.8,319.9 749.6,319.5 758.4,319.0 767.2,303.0 776.0,306.8 784.8,312.1 793.6,323.0 802.4,323.0 811.2,323.0 820.0,323.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="830" y="317.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">1,581 commits</text>
@@ -68,8 +68,8 @@
 <rect x="210" y="450.0" width="250" height="10" rx="3" fill="#3987e5"/>
 <text x="470" y="459.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">100% closed · 0 open</text>
 <line x1="600" y1="465.0" x2="820" y2="465.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,465.0 608.8,465.0 617.6,465.0 626.4,465.0 635.2,465.0 644.0,465.0 652.8,465.0 661.6,465.0 670.4,465.0 679.2,465.0 688.0,465.0 696.8,465.0 705.6,465.0 714.4,465.0 723.2,465.0 732.0,465.0 740.8,465.0 749.6,465.0 758.4,465.0 767.2,447.2 776.0,445.0 784.8,462.3 793.6,463.5 802.4,460.9 811.2,464.8 820.0,465.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="459.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">190 commits</text>
+<polyline points="600.0,465.0 608.8,465.0 617.6,465.0 626.4,465.0 635.2,465.0 644.0,465.0 652.8,465.0 661.6,465.0 670.4,465.0 679.2,465.0 688.0,465.0 696.8,465.0 705.6,465.0 714.4,465.0 723.2,465.0 732.0,465.0 740.8,465.0 749.6,465.0 758.4,465.0 767.2,447.2 776.0,445.0 784.8,462.3 793.6,463.5 802.4,460.9 811.2,464.8 820.0,464.8" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="459.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">191 commits</text>
 <text x="0" y="488" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#656c76">OTHER</text>
 <line x1="0" y1="493" x2="920" y2="493" stroke="#30363d" stroke-width="1"/>
 <text x="0" y="515.0" font-size="13" font-weight="500" fill="#f0f6fc">LayoutRack</text>
@@ -94,8 +94,8 @@
 <text x="0" y="605.0" font-size="13" font-weight="500" fill="#f0f6fc">Version-Control</text>
 <text x="210" y="605.0" font-size="12" fill="#656c76">no issues yet</text>
 <line x1="600" y1="611.0" x2="820" y2="611.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,611.0 608.8,611.0 617.6,611.0 626.4,611.0 635.2,611.0 644.0,611.0 652.8,611.0 661.6,611.0 670.4,611.0 679.2,611.0 688.0,611.0 696.8,611.0 705.6,611.0 714.4,611.0 723.2,611.0 732.0,611.0 740.8,611.0 749.6,611.0 758.4,611.0 767.2,611.0 776.0,611.0 784.8,611.0 793.6,591.0 802.4,611.0 811.2,611.0 820.0,591.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="605.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">2 commits</text>
+<polyline points="600.0,611.0 608.8,611.0 617.6,611.0 626.4,611.0 635.2,611.0 644.0,611.0 652.8,611.0 661.6,611.0 670.4,611.0 679.2,611.0 688.0,611.0 696.8,611.0 705.6,611.0 714.4,611.0 723.2,611.0 732.0,611.0 740.8,611.0 749.6,611.0 758.4,611.0 767.2,611.0 776.0,611.0 784.8,611.0 793.6,606.0 802.4,611.0 811.2,611.0 820.0,591.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="605.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">5 commits</text>
 <text x="0" y="635.0" font-size="13" font-weight="500" fill="#f0f6fc">cktImg</text>
 <rect x="210" y="626.0" width="250" height="10" rx="3" fill="#3987e5"/>
 <text x="470" y="635.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">100% closed · 0 open</text>
@@ -105,6 +105,6 @@
 <text x="0" y="665.0" font-size="13" font-weight="500" fill="#f0f6fc">schemify-index</text>
 <text x="210" y="665.0" font-size="12" fill="#656c76">no issues yet</text>
 <line x1="600" y1="671.0" x2="820" y2="671.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,671.0 608.8,671.0 617.6,671.0 626.4,671.0 635.2,671.0 644.0,671.0 652.8,671.0 661.6,671.0 670.4,671.0 679.2,671.0 688.0,671.0 696.8,671.0 705.6,671.0 714.4,671.0 723.2,671.0 732.0,671.0 740.8,671.0 749.6,671.0 758.4,671.0 767.2,671.0 776.0,671.0 784.8,668.1 793.6,668.1 802.4,671.0 811.2,671.0 820.0,651.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="665.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">9 commits</text>
+<polyline points="600.0,671.0 608.8,671.0 617.6,671.0 626.4,671.0 635.2,671.0 644.0,671.0 652.8,671.0 661.6,671.0 670.4,671.0 679.2,671.0 688.0,671.0 696.8,671.0 705.6,671.0 714.4,671.0 723.2,671.0 732.0,671.0 740.8,671.0 749.6,671.0 758.4,671.0 767.2,671.0 776.0,671.0 784.8,669.2 793.6,669.2 802.4,671.0 811.2,671.0 820.0,651.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="665.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">13 commits</text>
 </svg>
