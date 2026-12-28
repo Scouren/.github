@@ -18,21 +18,23 @@ ORG = "Scouren"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEEKS = 26
 
-# Groups match the Open Source page on scouren.com; a public repo missing here lands in "Other".
-# (group, repo, main CI workflow file or None)
+# A public repo missing here lands in "Other". (group, repo, main CI workflow file or None)
 REPOS = [
-    ("Schemify ecosystem", "Schemify-Plugins", "ci.yml"),
-    ("Schemify ecosystem", "GmIdW", "ci.yml"),
-    ("Schemify ecosystem", "Interoperate", "ci.yml"),
-    ("Schemify ecosystem", "Schemify-Themes", "gate.yaml"),
-    ("Simulation", "ESpice", "test.yml"),
-    ("Simulation", "VerA", "test.yaml"),
-    ("Verification", "GPurify", "test.yml"),
-    ("Project setup & standards", "AMTemplate", "ci.yaml"),
-    ("Project setup & standards", "Conformance-Suite", "conformance.yml"),
+    ("Plugins", "GmIdW", "test.yaml"),
+    ("Plugins", "cktImg", "test.yaml"),
+    ("Plugins", "Secular", "test.yaml"),
+    ("Plugins", "Interoperate", "ci.yml"),
+    ("Plugins", "Version-Control", "ci.yml"),
+    ("Plugins", "Schemify-Themes", "gate.yaml"),
+    ("Helpers", "SPRack", "test.yaml"),
+    ("Helpers", "Conformance-Suite", "conformance.yml"),
+    ("Helpers", "AMTemplate", "ci.yaml"),
+    ("Compilers and simulators", "ESpice", "test.yml"),
+    ("Compilers and simulators", "VerA", "test.yaml"),
+    ("Compilers and simulators", "GPurify", "test.yml"),
 ]
-# Distribution repos for Schemify itself; the profile's Schemify section covers them.
-SKIP = {".github", "Schemify-Releases", "homebrew-schemify"}
+# Parts of Schemify itself; the profile's Schemify section covers them.
+SKIP = {".github", "Schemify", "Schemify-Plugins", "Schemify-Releases", "homebrew-schemify", "schemify-index"}
 
 # Ordinal blue pair validated with the dataviz validator (closed > open) on GitHub's surfaces.
 THEMES = {
