@@ -18,7 +18,7 @@
   <img src="screenshots/steps/03-sim.png" alt="Schemify after a simulation: the RC bench, its docs page, and the Results pane with the run's measurements and log" width="860">
 </p>
 
-**Schemify is our schematic editor for analog and mixed-signal IC design.** It's a fast, lightweight replacement for xschem, written in Rust. It draws schematics, writes netlists for ESpice, ngspice, Xyce, LTspice, HSPICE, CDL, Spectre and Verilog, runs the simulation and shows the waveforms. It imports xschem libraries and PDKs, so you can switch without redrawing anything.
+**Schemify is our schematic editor for analog and mixed-signal IC design.** It's a fast, lightweight replacement for xschem, open source and written in Zig. It draws schematics, writes netlists for ESpice, ngspice, Xyce, LTspice, HSPICE, CDL, Spectre and Verilog, runs the simulation and shows the waveforms. It imports xschem libraries and PDKs, so you can switch without redrawing anything.
 
 <p align="center">
   <img src="screenshots/docs-pane.png" alt="Schemify showing a five-transistor OTA beside its docs page, where every transistor width is computed from a gm/Id target" width="860">
@@ -34,8 +34,8 @@
 
 | | |
 |---|---|
-| **Built-in plugins** | [cktImg](https://github.com/Scouren/cktImg): netlist to schematic drawing · [GmIdW](https://github.com/Scouren/GmIdW): gm/Id sizing · [Secular](https://github.com/Scouren/Secular): layout generation to GDS · [LayoutRack](https://github.com/Scouren/LayoutRack): rule decks, DRC, LVS and PEX runs and their results · [SpiceRack](https://github.com/Scouren/SPRack): netlists and simulator runs in every SPICE dialect |
-| **From the store** | [Interoperate](https://github.com/Scouren/Interoperate): import and export with xschem and Virtuoso, PDK installs · [Schemify-Themes](https://github.com/Scouren/Schemify-Themes): themes and colour schemes · [Version-Control](https://github.com/Scouren/Version-Control): git and other version control, with the source control pane, badges and diff |
+| **Built-in plugins** | [cktImg](https://github.com/Scouren/cktImg): netlist to schematic drawing · [GmIdW](https://github.com/Scouren/GmIdW): gm/Id sizing · [Secular](https://github.com/Scouren/Secular): layout generation to GDS · [Interoperate](https://github.com/Scouren/Interoperate): PDK downloads, and designs to and from xschem and Virtuoso · Simulators and Checks: install and pick what simulates, and what runs DRC, LVS and PEX. Every netlist is written by [SPRack](https://github.com/Scouren/SPRack) |
+| **From the store** | [Schemify-Themes](https://github.com/Scouren/Schemify-Themes): themes and colour schemes · [Version-Control](https://github.com/Scouren/Version-Control): git and other version control, with the source control pane, badges and diff |
 
 ### From schematic to simulation, step by step
 
@@ -50,7 +50,7 @@
 | ![The generated layout open in KLayout](screenshots/steps/10-klayout.png) | |
 | 7. Generate the layout and open it in KLayout | |
 
-### The agent (in progress)
+### The agent: your own Claude Code, Codex or OpenCode, working on the schematic
 
 | | | |
 |---|---|---|
