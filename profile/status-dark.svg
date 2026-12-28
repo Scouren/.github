@@ -70,8 +70,8 @@
 <rect x="438" y="454.0" width="22" height="10" rx="3" fill="#184f95"/>
 <text x="470" y="463.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">91% closed · 22 open</text>
 <line x1="600" y1="469.0" x2="820" y2="469.0" stroke="#30363d" stroke-width="1"/>
-<polyline points="600.0,465.8 608.8,466.0 617.6,464.8 626.4,466.0 635.2,465.1 644.0,464.5 652.8,464.9 661.6,464.8 670.4,465.1 679.2,464.9 688.0,465.4 696.8,465.1 705.6,464.7 714.4,464.9 723.2,465.2 732.0,449.0 740.8,459.4 749.6,465.2 758.4,469.0 767.2,469.0 776.0,469.0 784.8,469.0 793.6,469.0 802.4,469.0 811.2,469.0 820.0,469.0" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="463.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">629 commits</text>
+<polyline points="600.0,465.8 608.8,466.0 617.6,464.8 626.4,466.0 635.2,465.1 644.0,464.5 652.8,464.9 661.6,464.8 670.4,465.1 679.2,464.9 688.0,465.4 696.8,465.1 705.6,464.7 714.4,464.9 723.2,465.2 732.0,449.0 740.8,459.4 749.6,465.2 758.4,469.0 767.2,469.0 776.0,469.0 784.8,469.0 793.6,469.0 802.4,469.0 811.2,469.0 820.0,468.9" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="463.0" font-size="12" fill="#9198a1" style="font-variant-numeric:tabular-nums">630 commits</text>
 <text x="0" y="493.0" font-size="13" font-weight="500" fill="#f0f6fc">VerA</text>
 <rect x="210" y="484.0" width="237" height="10" rx="3" fill="#3987e5"/>
 <rect x="449" y="484.0" width="11" height="10" rx="3" fill="#184f95"/>
