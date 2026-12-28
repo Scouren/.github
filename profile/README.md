@@ -8,7 +8,7 @@
 <p align="center">
   Analog and mixed-signal IC design tools, from schematic to sign-off.<br>
   <a href="https://scouren.com"><b>scouren.com</b></a> ·
-  <a href="https://github.com/Scouren/Schemify-Releases/releases/latest">Download Schemify</a> ·
+  <a href="https://github.com/Scouren/Schemify">Schemify</a> ·
   <a href="#open-source">Open source</a>
 </p>
 
@@ -60,11 +60,11 @@
 ### Install
 
 ```sh
-brew install scouren/schemify/schemify          # macOS and Linux
-nix run github:Scouren/Schemify-Releases        # Nix and NixOS
+brew tap scouren/schemify https://github.com/Scouren/Schemify   # macOS and Linux
+brew install schemify
 ```
 
-There are also `.deb`, `.rpm`, Arch and Windows builds on the [releases page](https://github.com/Scouren/Schemify-Releases/releases/latest) and at [scouren.com](https://scouren.com). To build plugins and themes, start with the [Schemify plugin SDK](https://github.com/Scouren/Schemify-Plugins).
+There are also `.deb`, `.rpm`, Arch and Windows builds on the [releases page](https://github.com/Scouren/Schemify/releases/latest) and at [scouren.com](https://scouren.com). These are 1.0.0; to run the app that follows it, [build it from source](https://github.com/Scouren/Schemify#install). To write a plugin or a theme, start with [its guide](https://github.com/Scouren/Schemify/tree/main/docs/plugins).
 
 ## Open source
 

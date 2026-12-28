@@ -34,7 +34,7 @@ REPOS = [
     ("Compilers and simulators", "GPurify", "test.yml"),
 ]
 # Parts of Schemify itself; the profile's Schemify section covers them.
-SKIP = {".github", "Schemify", "Schemify-Plugins", "Schemify-Releases", "homebrew-schemify", "schemify-index"}
+SKIP = {".github", "Schemify", "Schemify-Releases", "homebrew-schemify", "schemify-index"}
 
 # Ordinal blue pair validated with the dataviz validator (closed > open) on GitHub's surfaces.
 THEMES = {
