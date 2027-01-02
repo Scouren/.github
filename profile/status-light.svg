@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="674" viewBox="0 0 920 674" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
 <title id="t">Scouren project status</title>
-<desc id="d">Per project: issues closed and still open, and commits per week over the last 26 weeks. The table below the chart has the same projects. Updated 2027-01-01.</desc>
+<desc id="d">Per project: issues closed and still open, and commits per week over the last 26 weeks. The table below the chart has the same projects. Updated 2027-01-02.</desc>
 <text x="0" y="22" font-size="18" font-weight="600" fill="#1f2328">Project status</text>
-<text x="0" y="44" font-size="12" fill="#59636e">Issues closed so far, and commits per week over the last 26 weeks (each row on its own scale). Updated 2027-01-01.</text>
+<text x="0" y="44" font-size="12" fill="#59636e">Issues closed so far, and commits per week over the last 26 weeks (each row on its own scale). Updated 2027-01-02.</text>
 <rect x="210" y="66" width="10" height="10" rx="2" fill="#2a78d6"/>
 <text x="225" y="75" font-size="12" fill="#59636e">closed</text>
 <rect x="280" y="66" width="10" height="10" rx="2" fill="#86b6ef"/>
@@ -45,8 +45,8 @@
 <rect x="396" y="308.0" width="64" height="10" rx="3" fill="#86b6ef"/>
 <text x="470" y="317.0" font-size="12" fill="#59636e" style="font-variant-numeric:tabular-nums">74% closed · 17 open</text>
 <line x1="600" y1="323.0" x2="820" y2="323.0" stroke="#d1d9e0" stroke-width="1"/>
-<polyline points="600.0,323.0 608.8,323.0 617.6,323.0 626.4,323.0 635.2,323.0 644.0,323.0 652.8,323.0 661.6,323.0 670.4,323.0 679.2,323.0 688.0,323.0 696.8,322.7 705.6,323.0 714.4,322.3 723.2,323.0 732.0,318.3 740.8,320.0 749.6,308.9 758.4,309.0 767.2,312.4 776.0,303.0 784.8,322.7 793.6,323.0 802.4,323.0 811.2,321.9 820.0,322.5" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="317.0" font-size="12" fill="#59636e" style="font-variant-numeric:tabular-nums">689 commits</text>
+<polyline points="600.0,323.0 608.8,323.0 617.6,323.0 626.4,323.0 635.2,323.0 644.0,323.0 652.8,323.0 661.6,323.0 670.4,323.0 679.2,323.0 688.0,323.0 696.8,322.7 705.6,323.0 714.4,322.3 723.2,323.0 732.0,318.3 740.8,320.0 749.6,308.9 758.4,309.0 767.2,312.4 776.0,303.0 784.8,322.7 793.6,323.0 802.4,323.0 811.2,320.3 820.0,321.2" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="317.0" font-size="12" fill="#59636e" style="font-variant-numeric:tabular-nums">718 commits</text>
 <text x="0" y="347.0" font-size="13" font-weight="500" fill="#1f2328">Conformance-Suite</text>
 <rect x="210" y="338.0" width="250" height="10" rx="3" fill="#2a78d6"/>
 <text x="470" y="347.0" font-size="12" fill="#59636e" style="font-variant-numeric:tabular-nums">100% closed · 0 open</text>
@@ -72,8 +72,8 @@
 <rect x="449" y="454.0" width="11" height="10" rx="3" fill="#86b6ef"/>
 <text x="470" y="463.0" font-size="12" fill="#59636e" style="font-variant-numeric:tabular-nums">95% closed · 4 open</text>
 <line x1="600" y1="469.0" x2="820" y2="469.0" stroke="#d1d9e0" stroke-width="1"/>
-<polyline points="600.0,465.9 608.8,466.5 617.6,466.1 626.4,465.9 635.2,465.6 644.0,465.8 652.8,465.4 661.6,466.6 670.4,466.2 679.2,466.2 688.0,465.7 696.8,465.5 705.6,465.9 714.4,465.5 723.2,465.0 732.0,449.0 740.8,452.8 749.6,458.1 758.4,469.0 767.2,469.0 776.0,469.0 784.8,469.0 793.6,469.0 802.4,469.0 811.2,469.0 820.0,468.9" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="830" y="463.0" font-size="12" fill="#59636e" style="font-variant-numeric:tabular-nums">1,385 commits</text>
+<polyline points="600.0,467.0 608.8,467.5 617.6,467.2 626.4,467.1 635.2,466.8 644.0,467.0 652.8,466.7 661.6,467.5 670.4,467.2 679.2,467.2 688.0,466.9 696.8,466.8 705.6,467.0 714.4,466.8 723.2,466.5 732.0,456.4 740.8,458.8 749.6,462.2 758.4,469.0 767.2,469.0 776.0,469.0 784.8,469.0 793.6,469.0 802.4,458.3 811.2,449.0 820.0,450.6" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="830" y="463.0" font-size="12" fill="#59636e" style="font-variant-numeric:tabular-nums">2,523 commits</text>
 <text x="0" y="493.0" font-size="13" font-weight="500" fill="#1f2328">GPurify</text>
 <rect x="210" y="484.0" width="48" height="10" rx="3" fill="#2a78d6"/>
 <rect x="260" y="484.0" width="200" height="10" rx="3" fill="#86b6ef"/>
